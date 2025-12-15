@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "TH-EN Keyboard Layout Fixer (ExecuteScript)",
+  "version": "1.0.4",
+  "description": "เลือกข้อความแล้วแปลง EN/TH ตามแป้นเกษมณี (auto detect) ใช้ได้ทุกเว็บ",
+  "permissions": [
+    "scripting",
+    "contextMenus",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "convert-selection-smart": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Convert selected text TH/EN (auto detect)"
+    }
+  }
+}
